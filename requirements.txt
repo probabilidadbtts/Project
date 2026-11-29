@@ -1,0 +1,9 @@
+requests
+aiohttp
+pandas
+numpy
+scikit-learn
+xgboost
+catboost
+tensorflow
+python-dotenv
